@@ -1,7 +1,8 @@
-<map version="freeplane 1.11.5">
+<map version="freeplane 1.12.1">
 <!--To view this file, download free mind mapping software Freeplane from https://www.freeplane.org -->
-<node TEXT="Essential EA Tool" LOCALIZED_STYLE_REF="AutomaticLayout.level.root" FOLDED="false" ID="ID_1090958577" CREATED="1409300609620" MODIFIED="1704291509130" VGAP_QUANTITY="3 pt"><hook NAME="MapStyle" background="#d6e8e8" zoom="1.069">
-    <properties show_icon_for_attributes="true" edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" show_note_icons="true" associatedTemplateLocation="template:/light_sky_element_template.mm" fit_to_viewport="false"/>
+<node TEXT="Essential EA Tool" LOCALIZED_STYLE_REF="AutomaticLayout.level.root" FOLDED="false" ID="ID_1090958577" CREATED="1409300609620" MODIFIED="1704291509130" VGAP_QUANTITY="3 pt"><hook NAME="MapStyle" background="#d6e8e8ff" zoom="1.069">
+    <properties show_icon_for_attributes="true" edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" show_note_icons="true" associatedTemplateLocation="template:/light_sky_element_template.mm" fit_to_viewport="false" show_icons="BESIDE_NODES" show_tags="UNDER_NODES"/>
+    <tags category_separator="::"/>
 
 <map_styles>
 <stylenode LOCALIZED_TEXT="styles.root_node" STYLE="oval" UNIFORM_SHAPE="true" VGAP_QUANTITY="24 pt">
@@ -15,6 +16,9 @@
 <richcontent TYPE="NOTE" CONTENT-TYPE="plain/auto"/>
 </stylenode>
 <stylenode LOCALIZED_TEXT="defaultstyle.details" COLOR="#fff024" BACKGROUND_COLOR="#000000"/>
+<stylenode LOCALIZED_TEXT="defaultstyle.tags">
+<font SIZE="10"/>
+</stylenode>
 <stylenode LOCALIZED_TEXT="defaultstyle.attributes">
 <font SIZE="9"/>
 </stylenode>
@@ -344,7 +348,7 @@
 <node TEXT="Business Capability Summary" ID="ID_1641714643" CREATED="1704565306805" MODIFIED="1704565311857"/>
 </node>
 </node>
-<node TEXT="006/007 Build Business Capability Model through Import Utility" FOLDED="true" POSITION="top_or_left" ID="ID_553149907" CREATED="1704482508677" MODIFIED="1713625502640"><richcontent TYPE="NOTE">
+<node TEXT="006/007 Build Business Capability Model through Import Utility" POSITION="top_or_left" ID="ID_553149907" CREATED="1704482508677" MODIFIED="1713625502640"><richcontent TYPE="NOTE">
 <html>
   <head>
     
@@ -360,7 +364,7 @@
 <node TEXT="Essential Import Utility" ID="ID_1749633700" CREATED="1706648775216" MODIFIED="1706648811980" LINK="https://enterprise-architecture.org/university/open-exchange-xml-data-loader-cloud-docker/"/>
 </node>
 <node TEXT="Get LuanchPad: https://enterprise-architecture.org/products/essential-launchpad/" ID="ID_386506889" CREATED="1706648228500" MODIFIED="1706648242518" LINK="https://enterprise-architecture.org/products/essential-launchpad/"/>
-<node TEXT="Creating an Import" FOLDED="true" ID="ID_1192215735" CREATED="1704575774996" MODIFIED="1706648744180" LINK="https://enterprise-architecture.org/university/creating-imports-by-defining-an-import-specification/"><richcontent TYPE="NOTE">
+<node TEXT="Creating an Import" ID="ID_1192215735" CREATED="1704575774996" MODIFIED="1706648744180" LINK="https://enterprise-architecture.org/university/creating-imports-by-defining-an-import-specification/"><richcontent TYPE="NOTE">
 <html>
   <head>
     
@@ -449,7 +453,7 @@
 <node TEXT="The relationships between them in a mapping worksheet, to populate the Application Provider Role class" ID="ID_440872091" CREATED="1704576537107" MODIFIED="1704576559954"/>
 </node>
 </node>
-<node TEXT="Creating the Worksheet" FOLDED="true" ID="ID_151290200" CREATED="1704576565340" MODIFIED="1704576570868">
+<node TEXT="Creating the Worksheet" ID="ID_151290200" CREATED="1704576565340" MODIFIED="1704576570868">
 <node TEXT="Definition Worksheets" ID="ID_1723755759" CREATED="1704576685012" MODIFIED="1704579026854">
 <node TEXT="Your definition worksheet should always have 3 columns in B, C and D" ID="ID_847082721" CREATED="1704579018576" MODIFIED="1704579032952">
 <node TEXT="B - The ID Column: ensure this is a unique identifier. (We usually use one or two letters of the class name and a number, ie. for Business Process BP001 onwards. Ensure each sheet has a unique identifier.)" POSITION="bottom_or_right" ID="ID_1745008374" CREATED="1704576733213" MODIFIED="1704578675482"/>
@@ -480,7 +484,7 @@
 </node>
 </node>
 </node>
-<node TEXT="Creating the Import Speficiation" FOLDED="true" ID="ID_1932483855" CREATED="1704576598166" MODIFIED="1704576603640">
+<node TEXT="Creating the Import Speficiation" ID="ID_1932483855" CREATED="1704576598166" MODIFIED="1704576603640">
 <node TEXT="Define the Requirements" ID="ID_1777186480" CREATED="1704576656668" MODIFIED="1704592014485"><richcontent TYPE="NOTE">
 <html>
   <head>
